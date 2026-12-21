@@ -6,6 +6,11 @@
 
 ✈️ I work on the 777-8F Flight Test & Engineering Program
 
+🎲 Fun facts:
+- 🏀 I love basketball
+- 💈 I cut hair as a barber on the side
+- 📖 Currently reading *Basic Economics* by Thomas Sowell
+- 
 🛫 Work Accomplishments
 Led the 737-10 MAX Flight Test schedule through 2026 FAA Certification
 Owned the Product Development schedule to identify risks for engineers (NASA, 777-9, 787)
