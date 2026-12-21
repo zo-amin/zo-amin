@@ -7,7 +7,7 @@
 ✈️ I work on the 777-8F Flight Test & Engineering Program
 
 🎲 Fun facts:
-- 🏀 I love basketball
+-  Led the 737-10 MAX Flight Test schedule through 2026 FAA Certification
 - 💈 I cut hair as a barber on the side
 - 📖 Currently reading *Basic Economics* by Thomas Sowell
 - 
