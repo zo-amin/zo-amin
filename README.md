@@ -8,9 +8,7 @@
 
 🛫 Work Accomplishments:
 -  Led the 737-10 MAX Flight Test schedule through 2026 FAA Certification
--  Owned the Product Development schedule to identify risks for engineers (NASA, 777-9, 787)
 -  Certified 230+ aircraft measurement tools in 2 months during the 2024 Boeing strike
--  Established Structure Lab's scheduling process to resolve conflicts between static, fatigue, and screening tests
 -  Built Gantt charts for 8 commercial aircraft programs to improve assembly planning visibility across 2024-2025
 
 
